@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Game</title>
+</head>
+<body>
+    <div id="game-container">
+        <div id="start-screen" class="overlay-screen active">
+      <div class="menu-box">
+        <h1>MARIO RUN WEB</h1>
+        <p>Endless auto-runner. Press SPACE / UP / W to Jump.</p>
+        <button id="start-btn" class="action-btn">START GAME</button>
+      </div>
+      <div id="game-viewport">
+      <div id="game-world">
+      <div class="entity tile ground" style="left: 0px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 32px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 64px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 96px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 128px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 160px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 192px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 224px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 256px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 288px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 320px; top: 284px; width: 32px; height: 116px;"></div>
+      <div class="entity tile ground" style="left: 352px; top: 284px; width: 32px; height: 116px;"></div>
+      
+      </div>
+    </div>
+    </div>
+    </div>
+    <script>
+        // Scale viewport according to parent window resize (to maintain aspect ratio)
+        const resize = () => {
+            const scale = Math.min(window.innerWidth / 800, window.innerHeight / 400);
+            document.documentElement.style.setProperty('--scale', scale);
+        };
+        window.onresize = resize;
+        window.onload = resize;
+    </script>
+</body>
+</html>
